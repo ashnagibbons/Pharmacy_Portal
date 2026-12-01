@@ -2,7 +2,7 @@
 
 A PHP and MySQL/MariaDB pharmacy portal that manages patients, pharmacists, medications, prescriptions, inventory, and sales. It is a classroom prototype and uses **fictional data only**.
 
-**Author:** _[Your Name]_ — Lehman College, CIS 344, Prof. Yanilda Peralta Ramos
+**Author:** _Ashna Gibbons_ — Lehman College, CIS 344, Prof. Yanilda Peralta Ramos
 
 ## Environment
 
