@@ -86,4 +86,4 @@ All names and contact details are fictional (`@example.com`).
 
 ## Report
 
-The PDF report (ER diagram, schema and constraints, method explanations, SQL objects, screenshots, test cases, and conclusions) is in this repository as _[Report.pdf]_.
+The PDF report (ER diagram, schema and constraints, method explanations, SQL objects, screenshots, test cases, and conclusions) is in this repository as _CIS344Final Project Report.pdf_.
